@@ -1,5 +1,3 @@
-# Smelting
-
 Many items can be smelted to produce special ash or other items. 
 
 ![Smelting recipes](http://www.mediafire.com/convkey/66ac/enz8pf8ssf9up7cfg.jpg)
