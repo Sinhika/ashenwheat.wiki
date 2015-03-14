@@ -25,6 +25,10 @@ Section "zz boolean configuration" has several particle effects, all set to fals
 
 With lighting, none of the crops should be bright enough to affect monster generation, or enable crop growth on their own. Scintillawheat is the brightest, and should not affect mushrooms. The bales, and Ossid Lanterns, have the same light value as a Jack-O-Lantern \(1.000\).
 
+## Mod Combatibility
+
+- Mine Factory Reloaded for 1.7.10
+
 ## Brief History
 
 Ashenwheat was actually one of the first mods **akkamaddi** attempted, though there were minor setbacks, and his focus was diverted to Simple Ores. It is now finished, and at a point where it could grow.
