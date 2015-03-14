@@ -1,6 +1,6 @@
 # Ashenwheat - four new crops for Minecraft
 
-![](http://www.mediafire.com/convkey/f7b7/yc230e4ij2cpd2vfg.jpg)
+![Ashenwheat crops & blocks](http://www.mediafire.com/convkey/f7b7/yc230e4ij2cpd2vfg.jpg)
 
 ## What is it?
 
@@ -12,6 +12,8 @@ This a small farming mod, adding four utility crops:
 * and [[Scintillawheat]] \(can make Glowstone Dust\). 
 
 For those that use Forestry, Calcified Ash \(smelted Ossid Root\) is regsitered as "dustAsh" to the Ore Dictionary, and should work as Ash in that mod's recipes.
+
+![Ashenwheat items](http://www.mediafire.com/convkey/6569/icsd6e1aer60w4gfg.jpg)
 
 ## Brief History
 
