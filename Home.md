@@ -15,6 +15,16 @@ For those that use Forestry, Calcified Ash \(smelted Ossid Root\) is regsitered 
 
 ![Ashenwheat items](http://www.mediafire.com/convkey/6569/icsd6e1aer60w4gfg.jpg)
 
+## Configuration
+
+The configuration file to Ashenwheat \(under the folder "akkamaddi" in the config directory\), contains many Boolean variables. To begin, there is seed generation. Section "xx seeds in chests" is set to true by default. This allows seeds, and rarely some items, to appear in chests. This can be disabled.
+
+Section "yy wild grass drops" has one entry per crop \(four total\), allowing each to enable dropping of [[Ashenwheat]] crop seeds on breaking of wild grass. All four are set to false by default, and so must be set to true to have the crops appear from random grass drops. The probabilities for grass drops are all quite low. [[Ashenwheat]] is 4%, [[Ossidroot]] is 3%, [[Thundergrass]] is 2%, and [[Scintillawheat]] is 1% per broken grass.
+
+Section "zz boolean configuration" has several particle effects, all set to false by default. [[Ashenwheat]] crop can be set to flame, and the bales can be set to flame and smoke. Similarly, [[Scintillawheat]] crops and bales can separately be set to sparkle. [[Ossidroot]] crop can be set to "gloom", as can the Ossidroot Lanterns (not root blocks, only lanterns). [[Thundergrass]] can be set to smoke.
+
+With lighting, none of the crops should be bright enough to affect monster generation, or enable crop growth on their own. Scintillawheat is the brightest, and should not affect mushrooms. The bales, and Ossid Lanterns, have the same light value as a Jack-O-Lantern \(1.000\).
+
 ## Brief History
 
 Ashenwheat was actually one of the first mods **akkamaddi** attempted, though there were minor setbacks, and his focus was diverted to Simple Ores. It is now finished, and at a point where it could grow.
