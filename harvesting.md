@@ -1,5 +1,3 @@
-# Harvesting
-
 When harvesting, all crops become darker. [[Ashenwheat]] becomes more rust-colored, while [[Scintillawheat]] becomes more brown. [[Thundergrass]] becomes tall and dark. The colors on the [[Ossidroot]] vines become darker \(with a greenish tip\), and they eyes of the root can be seen "peeking up".
 
 ![Crop to seed recipe](http://www.mediafire.com/convkey/a423/mpmdqox963ub339fg.jpg)
