@@ -1,6 +1,6 @@
 # Ashenwheat
 
-The namesake of the mod. This is a dark, sulphurous strain of wheat that literally emits burning embers. It glows from internal heat. While slower-growing than normal wheat, it can be used to make hay bales and bread, and even cookies! All Ashenwheat products will burn as fuel in any furnace which accepts standard fuel, and Ashenbread will smelt into charcoal. When [[harvesting]], all crops become darker.
+The namesake of the mod. This is a dark, sulphurous strain of wheat that literally emits burning embers. It glows from internal heat. While slower-growing than normal wheat, it can be used to make hay bales and bread, and even cookies! All Ashenwheat products will burn as fuel in any furnace which accepts standard fuel, and Ashenbread will [[smelting|smelt]] into charcoal. When [[harvesting]], all crops become darker.
 
 ## Products
 
@@ -22,4 +22,4 @@ Lastly, ashenwheat can be used as a fuel. The values, in terms of items smelted,
 - Ashenwheat Cookie: 4 cookies per item
 - Ashenwheat Seeds: 8 seeds per item
 
-For speed, the bale is the most effective use of fuel. If more time is allowed, smelting bread into charcoal is the most efficient use. Also, a large surplus of seeds can use used for fuel, rather than simply stored.
+For speed, the bale is the most effective use of fuel. If more time is allowed, [[smelting]] bread into charcoal is the most efficient use. Also, a large surplus of seeds can use used for fuel, rather than simply stored.
