@@ -11,7 +11,7 @@ This a small farming mod, adding four utility crops:
 * [[Thundergrass]] \(can make gunpowder\), 
 * and [[Scintillawheat]] \(can make Glowstone Dust\). 
 
-For those that use Forestry, Calcified Ash \(smelted Ossid Root\) is regsitered as "dustAsh" to the Ore Dictionary, and should work as Ash in that mod's recipes.
+For those that use Forestry, Calcified Ash \(smelted Ossid Root\) is registered as "dustAsh" to the Ore Dictionary, and should work as Ash in that mod's recipes.
 
 ![Ashenwheat items](http://www.mediafire.com/convkey/6569/icsd6e1aer60w4gfg.jpg)
 
