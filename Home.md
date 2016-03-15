@@ -28,6 +28,7 @@ With lighting, none of the crops should be bright enough to affect monster gener
 ## Mod Combatibility
 
 - Mine Factory Reloaded for 1.7.10
+- AgriCraft for 1.7.10
 
 ## Brief History
 
