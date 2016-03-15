@@ -4,7 +4,7 @@
 
 ## What is it?
 
-This a small farming mod, adding four utility crops:
+This is a small farming mod, adding four utility crops:
  
 * [[Ashenwheat]] \(a fuel, and can make charcoal\), 
 * [[Ossidroot]] \(can make Bonemeal\), 
