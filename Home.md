@@ -16,7 +16,7 @@ For those that use Forestry, Calcified Ash \(smelted Ossid Root\) is registered 
 
 ![Ashenwheat items](http://www.mediafire.com/convkey/6569/icsd6e1aer60w4gfg.jpg)
 
-Optionally, you may enabled several crops and other features from [[Wuppy29's Peaceful Pack]].
+Optionally, you may enabled several crops and other features from [[Wuppy29's Peaceful Pack]]. COMING SOON!
 
 ## Configuration
 
