@@ -4,12 +4,12 @@ Wuppy29's original [Peaceful Pack](http://wuppy29.blogspot.com/2012/08/peacefulp
 I have added the features I liked to Ashenwheat, because they are mostly crops, plus a few odds and ends like ender clams. The overall purpose of Ashenwheat + Peaceful Pack is to provide most of the major mob drops by alternate means while playing in peaceful mode.
 
 ## What Was Added from Peaceful Pack
-* Flax - provides a source of string, leather armor, and wool that can be farmed.
-* Rotten Plant - a source of rotten flesh that can be farmed.
-* Buried Remains - a rare source of rotten flesh.
-* Blaze Trees - a source of blaze rods and a yellow-tinted, oak-like wood from the Nether.
-* Ender Clams - a source of ender pearls.
-* Spider Eye Drops - have a chance of dropping from cobwebs.
+* [Flax](https://wuppysmods.fandom.com/wiki/Flax) - provides a source of string, leather armor, and wool that can be farmed.
+* [Rotten Plant](https://wuppysmods.fandom.com/wiki/Rotten_plants) - a source of rotten flesh that can be farmed... in the dark. On stone.
+* Buried Remains - a rare source of rotten flesh. Found in shallow graves (i.e., just below the grass).  
+* [Blaze Trees](https://wuppysmods.fandom.com/wiki/Blaze_trees) - a source of blaze rods and a yellow-tinted, oak-like wood from the Nether. Contrary to the original documentation, it does not burn. Because a Nether tree that burned wouldn't last long. This version also provides wood and the usual wood blocks that the original did not. Grows on/planted on netherrack, so primarily found in the Nether Wastes.
+* [Ender Clams](https://wuppysmods.fandom.com/wiki/Ender_clams) - a source of ender pearls. Found in oceans only (not rivers).
+* Spider Eye Drops - have a chance of dropping from cobwebs if shears used.
 
 ## What Was NOT Added from Peaceful Pack
 * Fossils - already added by vanilla Minecraft. In addition, vanilla composting and Ossidroot crops provide alternate sources of bone meal.
@@ -17,6 +17,7 @@ I have added the features I liked to Ashenwheat, because they are mostly crops, 
 * Goo - it's icky. Might be added later.
 * Chain - not in theme (crops & other natural things).
 * Ghast Ore - added in Netherrocks mod instead. 
+* Cooked Flesh - there are plenty of other foods, okay? We don't need to turn cannibal zombie.  
 
 ## Configuration Options
 
