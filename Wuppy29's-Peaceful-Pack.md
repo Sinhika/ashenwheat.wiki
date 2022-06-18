@@ -21,39 +21,39 @@ I have added the features I liked to Ashenwheat, because they are mostly crops, 
 
 ## Configuration Options
 
-The Ashenwheat common configuration file has options for enabling Peaceful Pack content. First, 'enablePeacefulPack' in the General section needs to be set to 'true'. Then, individual features can be enabled (or not) and configured as desired.  
+The Ashenwheat common configuration file has options for enabling Peaceful Pack content. First, 'enablePeacefulPack' in the General section needs to be set to 'true'. Then, individual features can be enabled (or not) and configured as desired. By default, everything is disabled. 
 
 `["Wuppy29's Peaceful Pack"]`  
 	`#Generate Blaze Trees in the Nether`   
-	`generateBlazeTrees = true`   
+	`generateBlazeTrees = false`   
 	`#Generate Ender Clams in the ocean`  
-	`generateEnderClams = true`  
+	`generateEnderClams = false`  
 	`#Generate Buried Remains underground`  
-	`generateBuriedRemains = true`  
+	`generateBuriedRemains = false`  
 
 	`["Wuppy29's Peaceful Pack".Flax]`  
 		`#Enable flax recipes`  
-		`enableFlaxRecipes = true`  
+		`enableFlaxRecipes = false`  
 		`#Should flax seed drop from breaking grass?`  
 		`dropFlaxSeed = false`  
 		`#Relative weight of flax seeds in grass drops`  
 		`#Range: 0 ~ 100`  
 		`relWeightFlaxSeeds = 4`  
 		`#Generate Flax in the Overworld`  
-		`generateFlax = true`  
+		`generateFlax = false`  
 
 	`["Wuppy29's Peaceful Pack"."Rotten Plant"]`  
 		`#Should rotten seed drop from breaking grass?`  
 		`dropRottenSeeds = false`  
 		`#Generate Rotten Plantes in caves`  
-		`generateRottenPlants = true`  
+		`generateRottenPlants = false`  
 		`#Relative weight of rotten seeds in grass drops`  
 		`#Range: 0 ~ 100`  
 		`relWeightRottenSeeds = 1`  
 
 	`["Wuppy29's Peaceful Pack"."Spider Eyes"]`  
 		`#Enable spider eyes dropping from cobwebs`  
-		`enableSpiderEyeDrops = true`  
+		`enableSpiderEyeDrops = false`  
 		`#Chance that spider eyes will drop from cobwebs`  
 		`#Range: 0.0 ~ 1.0`  
 		`spiderEyeDropChance = 0.5`  
