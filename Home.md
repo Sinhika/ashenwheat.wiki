@@ -32,30 +32,30 @@ Note that none of the individual Peaceful Pack features will be enabled unless t
 
 Section "wild grass drops" has one entry per crop \(four total\), allowing each to enable dropping of [[Ashenwheat]] crop seeds on breaking of wild grass. All but Scintilla Wheat are set to true by default (recent change!); earlier versions defaulted to 'false' and must be set to true to have the crops appear from random grass drops. The probabilities for grass drops are all quite low. [[Ashenwheat]] is roughly 4% (a little less than wheat), [[Ossidroot]] is 3%, [[Thundergrass]] is 2%, and [[Scintillawheat]] is 1% per broken grass if dropped seed is enabled.
 
-`["Wild Grass Drops"]`
-	`#Relative weight of wheat seeds in grass drops`
-	`#Range: 0 ~ 100`
-	`relWeightWheatSeeds = 10`
-	`#Should ashenwheat seeds drop from breaking grass?`
-	`DropAshSeeds = true`
-	`#Relative weight of ashenwheat seeds in grass drops`
-	`#Range: 0 ~ 100`
-	`relWeightAshSeeds = 8`
-	`#Should scintilla wheat seeds drop from breaking grass?`
-	`DropScintillaSeeds = false`
-	`#Relative weight of scintilla wheat seeds in grass drops`
-	`#Range: 0 ~ 100`
-	`relWeightScintillaSeeds = 3`
-	`#Should ossidroot seeds drop from breaking grass?`
-	`DropOssidSeeds = true`
-	`#Relative weight of ossidroot seeds in grass drops`
-	`#Range: 0 ~ 100`
-	`relWeightOssidSeeds = 5`
-	`#Should thundergrass seeds drop from breaking grass?`
-	`DropThunderSeeds = true`
-	`#Relative weight of thundergrass seeds in grass drops`
-	`#Range: 0 ~ 100`
-	`relWeightThunderSeeds = 4`
+`["Wild Grass Drops"]`  
+	`#Relative weight of wheat seeds in grass drops`  
+	`#Range: 0 ~ 100`  
+	`relWeightWheatSeeds = 10`  
+	`#Should ashenwheat seeds drop from breaking grass?`  
+	`DropAshSeeds = true`  
+	`#Relative weight of ashenwheat seeds in grass drops`  
+	`#Range: 0 ~ 100`  
+	`relWeightAshSeeds = 8`  
+	`#Should scintilla wheat seeds drop from breaking grass?`  
+	`DropScintillaSeeds = false`  
+	`#Relative weight of scintilla wheat seeds in grass drops`  
+	`#Range: 0 ~ 100`  
+	`relWeightScintillaSeeds = 3`  
+	`#Should ossidroot seeds drop from breaking grass?`  
+	`DropOssidSeeds = true`  
+	`#Relative weight of ossidroot seeds in grass drops`  
+	`#Range: 0 ~ 100`  
+	`relWeightOssidSeeds = 5`  
+	`#Should thundergrass seeds drop from breaking grass?`  
+	`DropThunderSeeds = true`  
+	`#Relative weight of thundergrass seeds in grass drops`  
+	`#Range: 0 ~ 100`  
+	`relWeightThunderSeeds = 4`  
 
 There is a section governing 'Crop Growth Rates'; it is recommended that you leave these values alone. See the page for [[Wuppy29's Peaceful Pack]] for its config values.
 
