@@ -22,11 +22,11 @@ Optionally, you may enabled several crops and other features from [Wuppy29's Pea
 
 The configuration file to Ashenwheat, contains many variables. To begin, the General section:
 
-`[General]`
-	`#Should seeds appear in some chests?`
-	`seedsInChests = true`
-	`#Enable Wuppy29's PeacefulPack content`
-	`enablePeacefulPack = true`
+`[General]`  
+	`#Should seeds appear in some chests?`  
+	`seedsInChests = true`  
+	`#Enable Wuppy29's PeacefulPack content`  
+	`enablePeacefulPack = true`  
 
 Note that none of the individual Peaceful Pack features will be enabled unless the general 'enablePeacefulPack' setting is true.
 
