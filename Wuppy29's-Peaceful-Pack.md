@@ -2,7 +2,7 @@ Wuppy29's original [Peaceful Pack](http://wuppy29.blogspot.com/2012/08/peacefulp
 
 I have added the features I liked to Ashenwheat, because they are mostly crops, plus a few odds and ends like ender clams. The overall purpose of Ashenwheat + Peaceful Pack is to provide most of the major mob drops by alternate means while playing in peaceful mode.
 
-## What Was Added
+## What Was Added from Peaceful Pack
 * Flax - provides a source of string, leather armor, and wool that can be farmed.
 * Rotten Plant - a source of rotten flesh that can be farmed.
 * Buried Remains - a rare source of rotten flesh.
@@ -10,5 +10,11 @@ I have added the features I liked to Ashenwheat, because they are mostly crops, 
 * Ender Clams - a source of ender pearls.
 * Spider Eye Drops - have a chance of dropping from cobwebs.
 
-## What Was NOT Added
-* Fossils - source of bones, already added by vanilla Minecraft.
+## What Was NOT Added from Peaceful Pack
+* Fossils - already added by vanilla Minecraft. In addition, vanilla composting and Ossidroot crops provide alternate sources of bone meal.
+* Sulphur and Niter - source of gunpowder; redundant with thundergrass.
+* Goo - it's icky. Might be added later.
+* Chain - not in theme (crops & other natural things).
+* Ghast Ore - added in Netherrocks mod instead. 
+
+
