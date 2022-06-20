@@ -26,7 +26,7 @@ The configuration file to Ashenwheat, contains many variables. To begin, the Gen
 	`#Should seeds appear in some chests?`  
 	`seedsInChests = true`  
 	`#Enable Wuppy29's PeacefulPack content`  
-	`enablePeacefulPack = true`  
+	`enablePeacefulPack = false`  
 
 Note that none of the individual Peaceful Pack features will be enabled unless the general 'enablePeacefulPack' setting is true.
 
